@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANONYMOUS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="auth" class="auth">
+  <h1>ANONYMOUS</h1>
+  <p>عالمك المجهول يبدأ هنا</p>
+
+  <h2 id="authTitle">تسجيل الدخول</h2>
+
+  <input id="username" placeholder="اسم المستخدم">
+  <input id="password" type="password" placeholder="كلمة المرور">
+
+  <button id="authButton" onclick="login()">دخول</button>
+
+  <p id="switchText">
+    ليس لديك حساب؟
+    <span onclick="switchAuth()">إنشاء حساب</span>
+  </p>
+
+  <p id="error"></p>
+</div>
+
+<div id="app" class="hidden">
+
+<header>
+  <h2>ANONYMOUS</h2>
+  <button onclick="logout()">خروج</button>
+</header>
+
+<main>
+
+<section id="home">
+  <div class="welcome">
+    <h2>مرحباً بك 👋</h2>
+    <p>شارك أفكارك وصورك بهوية مجهولة.</p>
+  </div>
+
+  <div class="create">
+    <textarea id="postText" placeholder="شنو حاب تنشر؟"></textarea>
+
+    <input type="file" id="postImage" accept="image/*">
+
+    <button onclick="publishPost()">نشر المنشور</button>
+  </div>
+
+  <div id="posts"></div>
+</section>
+
+<section id="profile" class="hidden">
+  <div class="profile">
+    <div class="avatar">👤</div>
+    <h2 id="profileName"></h2>
+    <p>حسابك المجهول ❤️</p>
+    <p id="myPosts"></p>
+  </div>
+</section>
+
+</main>
+
+<nav>
+  <button onclick="showPage('home')">🏠 الرئيسية</button>
+  <button onclick="showPage('profile')">👤 حسابي</button>
+</nav>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
