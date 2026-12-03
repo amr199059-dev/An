@@ -1,0 +1,186 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #10101a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.auth {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #191927;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.auth h1 {
+  color: #a78bfa;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.auth h2 {
+  margin: 25px 0 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0;
+  background: #252538;
+  border: 1px solid #393952;
+  border-radius: 10px;
+  color: white;
+  outline: none;
+}
+
+button {
+  background: #8055f5;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+#switchText {
+  margin-top: 20px;
+  color: #aaa;
+}
+
+#switchText span {
+  color: #a78bfa;
+  cursor: pointer;
+}
+
+#error {
+  color: #ff6666;
+  margin-top: 15px;
+}
+
+header {
+  background: #191927;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #a78bfa;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px;
+  padding-bottom: 100px;
+}
+
+.welcome {
+  background: linear-gradient(135deg,#7046e8,#a855f7);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  line-height: 2;
+}
+
+.create, .post, .profile {
+  background: #191927;
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 17px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.create button {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.post {
+  line-height: 1.8;
+}
+
+.user {
+  color: #bba8ff;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  border-top: 1px solid #303047;
+  padding-top: 12px;
+}
+
+.actions button {
+  background: #292940;
+}
+
+.comment {
+  background: #252538;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 9px;
+}
+
+.profile {
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.avatar {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #191927;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  border-top: 1px solid #393952;
+}
+
+nav button {
+  background: transparent;
+}
+
+@media(max-width:450px) {
+  .auth {
+    margin: 50px 15px;
+  }
+}
